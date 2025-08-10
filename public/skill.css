@@ -1,0 +1,19 @@
+.skill-card.card {
+  background-color: #1c2230 !important; 
+  color: white !important; 
+  border: 1px solid #4ef1ec !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(78, 241, 236, 0.6);
+}
+
+.skill-icon i {
+  color: #4ef1ec;
+}
+
+.skill-card p {
+  color: white !important;
+}

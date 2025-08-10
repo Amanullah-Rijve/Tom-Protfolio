@@ -1,0 +1,22 @@
+.about-section {
+  min-height: 100vh;
+}
+
+#about-img {
+  height: 300px;
+  width: 300px;
+  object-fit: cover;
+}
+
+.btn-custom {
+  background-color: #4ef1ec;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  transition: 0.3s ease-in-out;
+}
+
+.btn-custom:hover {
+  background-color: #3bd6d2;
+}

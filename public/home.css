@@ -1,0 +1,40 @@
+.home-section {
+  background-color: #0f141c; /* subtle dark background */
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.tagline {
+  color: #4ef1ec;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.highlight {
+  color: #4ef1ec;
+}
+
+#img {
+  height: 350px;
+  width: 350px;
+  background: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#img:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 20px rgba(78, 241, 236, 0.5);
+}
+
+#btn {
+  background-color: #4ef1ec;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  padding: 10px 20px;
+  transition: 0.3s ease;
+}
+
+#btn:hover {
+  background-color: #3bd6d2;
+}

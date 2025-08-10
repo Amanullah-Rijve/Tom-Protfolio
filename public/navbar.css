@@ -1,0 +1,15 @@
+#nav {
+  background-color: #212735;
+}
+
+#nav .navbar-nav .nav-link,
+#nav .navbar-brand {
+  color: #ffffff !important;
+  font-size: medium;
+}
+
+
+#nav .navbar-nav .nav-link:hover,
+#nav .navbar-brand:hover {
+  color: #4ef1ec !important;
+}
